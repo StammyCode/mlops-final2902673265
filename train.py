@@ -11,7 +11,7 @@ FEATURES = ["air_temp_k", "process_temp_k", "rotational_speed_rpm", "torque_nm",
 TARGET = "Machine failure"
 
 N_ESTIMATORS = 50
-MAX_DEPTH = 2
+MAX_DEPTH = 10
 RANDOM_STATE = 42
 
 def load_data(path=DATA_PATH):
